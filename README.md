@@ -1,5 +1,7 @@
 # Ratatui-json-tutorial Rewrite
 
+> This repository is archived and no longer maintained.
+
 An experimental rewrite of the Ratatui JSON tutorial to display the JSON as a pretty printed tree
 instead of just as key value pairs.
 
